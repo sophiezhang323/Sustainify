@@ -1,0 +1,9 @@
+szhang	5/25/2025	Car	10.0	1.92	Carpooled
+szhang	5/25/2025	Transit	2.5	0.48	
+szhang	5/25/2025	Walk	1.0	0.0	
+szhang	5/26/2025	Walk	1.1	0.0	
+szhang	5/26/2025	Car	1.0	0.192	
+szhang	5/26/2025	Transit	0.5	0.096	
+szhang	1/1/2025	Walk	5.0	0.0	
+szhang	1/1/2025	Car	5.0	0.96	
+szhang	1/1/2025	Car	5.0	0.96	
